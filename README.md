@@ -40,7 +40,7 @@ AI-powered job application assistant that analyzes your CV against job postings 
 ```bash
 # Clone the repo
 git clone https://github.com/sulthanularief148/JobApplicaitonAI-Agent.git
-cd applywise-ai
+cd JobApplicaitonAI-Agent
 
 # Install dependencies
 npm install
@@ -136,4 +136,4 @@ interface AIProvider {
 
 ## License
 
-MIT
+[MIT](LICENSE)
